@@ -10,32 +10,46 @@ Je kan ook boolean en numbers gebruiken. Je hoeft niks ervoor te zetten
 `\"` en `\'` geven een quotation mark in je tekst dat je print
 `\\` werkt ook.
 
+```python
 phrase = "Giraffe Academy"
 print(phrase.lower())
+```
 > Je kan je variabelen functions toevoegen. ben dee function maak je de tekst lowercase
 
+```python
 phrase = "Giraffe Academy"
 print(phrase.isupper())
+```
 > Je kan ook checken of er een function op de var zit of dat het allemaal uppercase zijn bv. Dit geeft een boolean output
 
+```python
 phrase = "Giraffe Academy"
 print(phrase.upper().isupper())
+```
 > Je kan ze ook combineren. Hierdoor is de output True. Geeft alleen de laatste function
 
+```python
 phrase = "Giraffe Academy"
 print(len(phrase))
+```
 > `len()`is basically de length function. Geeft ook de spaties weer
 
+```python
 phrase = "Giraffe Academy"
 print(phrase[0])
+```
 > In python werkt hetzelfde wellke je wilt hebben
 
+```python
 phrase = "Giraffe Academy"
 print(phrase.index("a"))
+```
 > De index function laat zien waar de eerste staat. Dus de output is bij deze 3
 
+```python
 phrase = "Giraffe Academy"
 print(phrase.replace("Giraffe", "Elephant"))
+```
 > Je kan replace gebruiken om dingen te replacen
 
 ## Working with numbers
@@ -43,186 +57,250 @@ kan ook decimalen numbers en negative numbers gebruiken
 
 modulo is gewoon %
 
+```python
 my_num = 5
 print(str(my_num) + ' hello world')
+```
 > Je kan ook een number naar een string maken, anders krijg je een error als je het combineert met een string.
 
+```python
 my_num = -5
 print(abs(my_num))
+```
 > absolute number
 
+```python
 my_num = 5
 print(pow(my_num, 2))
+```
 > Zo heb je de power function
 
+```python
 print(max(my_num, 2))
+```
 > Max is wat hoger is, min is welk getal lager is
 
+```python
 print(round(3.2))
+```
 > Round a number, floor is naar beneden afronden, ceil is naar boven afronden
 
+```python
 from math import *
+```
 > Om meer dingen te done moet je alles van math importen
 
+```python
 my_num = 5
 print(sqrt(25))
+```
 > Is de wortel van een getal
 
 ## Getting input from users
+```python
 name = input('enter your name: ')
 
 print("Hello " + name + '!')
+```
 
 > Je kan inputs in variabelen storen. De input is automatisch werkent door de python app
 
+```python
 name = input('enter your name: ')
 age = input('enter your age: ')
 
 print("Hello " + name + '! You are ' + age )
+```
 > Je kan ook meerdere inputs hebben en die wroden na elkaar laten zien
 
 ## Building a basic calculator
+```python
 num1 = input("Enter a number: ")
 num2 = input("Enter another number: ")
 
 result = int(num1) + int(num2)
 print(result)
+```
 > Moet de nummers in int() veranderen anders krijg je automatisch een string, float is hetzelfde maar dan met decimals. Dan krijg je geen error
 
 ## Lists
+```python
 friends = ['Kevin', 'Karen', 'Jim']
+```
 > Array is hetzelfde in pyhton als JS
 
+```python
 friends = ['Kevin', 'Karen', 'Jim']
 
 print(friends[0])
+```
 > Kan index weerggeven als je -1 doet ga je terug naar Jim
 
+```python
 friends = ['Kevin', 'Karen', 'Jim']
 
 print(friends[1:])
+```
 > Hiermee wordt de 0 index overgeslagen
-
+```python
 friends = ['Kevin', 'Karen', 'Jim', 'Oscar', 'Toby']
 
 print(friends[1:3])
+```
 > je kan ook een max aangeven, hierbij isde output ook karen en Jim
 
+```python
 friends = ['Kevin', 'Karen', 'Jim', 'Oscar', 'Toby']
 friends[1] = 'Mike'
 print(friends[1:3])
+```
 > Je kan variabelen ook hernoemen op deze manier
 
 ## List function
+```python
 lucky_numbers = [4, 8, 15, 16, 23, 42]
 friends = ['Kevin', 'Karen', 'Jim', 'Oscar', 'Toby']
 friends.extend(lucky_numbers)
 print(friends)
+```
 > De extends function combines 2 verschillende lists
 
+```python
 lucky_numbers = [4, 8, 15, 16, 23, 42]
 friends = ['Kevin', 'Karen', 'Jim', 'Oscar', 'Toby']
 friends.append("Creed")
 print(friends)
+```
 > Append zorgt ervoor dat je een  item aan een list toevoegd achter aan de list
 
+```python
 lucky_numbers = [4, 8, 15, 16, 23, 42]
 friends = ['Kevin', 'Karen', 'Jim', 'Oscar', 'Toby']
 friends.insert(1, "Creed")
 print(friends)
+```
 > Insert is zelfde als append, maar insert het nieuwe item tussen in de list
 
+```python
 lucky_numbers = [4, 8, 15, 16, 23, 42]
 friends = ['Kevin', 'Karen', 'Jim', 'Oscar', 'Toby']
 friends.remove( "Jim")
 print(friends)
+```
 > Remove, removed het item
 
+```python
 lucky_numbers = [4, 8, 15, 16, 23, 42]
 friends = ['Kevin', 'Karen', 'Jim', 'Oscar', 'Toby']
 friends.clear()
 print(friends)
+```
 > Clear delete de list wat erin zit
 
+```python
 lucky_numbers = [4, 8, 15, 16, 23, 42]
 friends = ['Kevin', 'Karen', 'Jim', 'Oscar', 'Toby']
 friends.pop()
 print(friends)
+```
 > Pop is het tegenovergestelde van append, het verwijderd de laatste
 
+```python
 lucky_numbers = [4, 8, 15, 16, 23, 42]
 friends = ['Kevin', 'Karen', 'Jim', 'Jim', 'Oscar', 'Toby']
 
 print(friends.count('Jim'))
+```
 > count geeft aan hoeveel er in de array staat
 
+```python
 lucky_numbers = [4, 8, 15, 16, 23, 42]
 friends = ['Kevin', 'Karen', 'Jim', 'Oscar', 'Toby']
 friends.sort()
 print(friends)
+```
 > Sorteerd naar alfabetische order, geld ook bij numbers
 
+```python
 lucky_numbers = [4, 8, 15, 16, 23, 42]
 friends = ['Kevin', 'Karen', 'Jim', 'Oscar', 'Toby']
 lucky_numbers.reverse()
 print(lucky_numbers)
+```
 > Reverse is reverse order
 
+```python
 lucky_numbers = [4, 8, 15, 16, 23, 42]
 friends = ['Kevin', 'Karen', 'Jim', 'Oscar', 'Toby']
 
 friends2 = friends.copy()
 print(friends2)
+```
 > copy kopieert een list
 
 ## Tuples
 een tuple is basically in const, je kan ze niet veranderen
 
+```python
 coordinates = (4, 5)
 print(coordinates[0])
+```
 > Zo log je een tuple
 
+```python
 coordinates = [(4, 5), (6, 7)]
 print(coordinates[0])
+```
 > Je kan ook een list van tuples maken
 
 ## Functions
+```python
 def say_hi(): {
     print("Hello World!")
 }
 
 say_hi()
+```
 > Basically kinda zelfde als JS met functions aanroepen. Curly brackets is supported, maar hoeft niet
 
+```python
 def say_hi(name):
     print("Hello World! " + name)
 
 say_hi('Mike')
+```
 > Net als JS kan je ook een event erop gooien
 
+```python
 def say_hi(name, age):
     print("Hello " + name.capitalize() + ", You are " + age)
 
 say_hi("Mike", "23")
 say_hi("jo", "23")
+```
 > Je kan ook meerdere events plaatsen
 
 ## Return statements
+```python
 def cube(num):
     return num * num * num
 
 print(cube(3))
+```
 > Moet return gebruiken om iets te krijgen
 
 ## If statements
+```python
 is_male = True
 
 if is_male:
     print("male")
 else:
     print("not male")
+```
 > Zo schrijf je een if, else statement in python
 
+```python
 is_male = True
 is_tall = True
 
@@ -230,8 +308,10 @@ if is_male or is_tall:
     print("You man or tall or both")
 else:
     print("not male nor tall")
+```
 > or is dat 1 van de if waar moet zijn
 
+```python
 is_male = True
 is_tall = True
 
@@ -239,8 +319,10 @@ if is_male and is_tall:
     print("You tall man")
 else:
     print("not male or tall")
+```
 > And is dat ze allebij juist zijn
 
+```python
 is_male = True
 is_tall = False
 
@@ -259,6 +341,7 @@ elif is_male and not is_tall:
     print("You short man")
 else:
     print("not male or tall")
+```
 > Elif is else if doe je op deze manier
 
 ## If statements & comparisons
