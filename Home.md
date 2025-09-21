@@ -345,6 +345,7 @@ else:
 > Elif is else if doe je op deze manier
 
 ## If statements & comparisons
+```python
 def max_number(number1, number2, number3):
     if number1 >= number2 and number1 >= number3:
         return number1
@@ -354,11 +355,13 @@ def max_number(number1, number2, number3):
         return number3
 
 print(max_number(300, 4, 50))
+```
 > Dit is een voorbeeld van een comparison. Je kan net als in JS >=, = <=, etc. gebruiken
 
 > Je kan ook een string gebruiken, maar dan met een ==, omdat die dan ook ziet dat het een string is ofcourse
 
 ## Building a better calculator
+```python
 number1 = float(input("Enter first number: ")) # Met float erachter kan je het antwoord meteen naar een float veranderen
 operator = input("Enter operator: ")
 number2 = float(input("Enter second number: "))
@@ -373,18 +376,21 @@ elif operator == "*":
     print(number1 * number2)
 else:
     print("Invalid operator") # Basically de error
+```
 
 ## Dictionaries
 Een program maken om afkortingen volledig uit te kunnen schrijven.
 
+```python
 monthConvertions = {
     "Jan": "January",
     "Feb": "February",
     "Mar": "March"
 }
-
+```
 > Alle keys (binnen curly brackets) moeten origineel zijn, beetje ID's maar geen classes
 
+```python
 monthConvertions = {
     "Jan": "January",
     "Feb": "February",
@@ -392,8 +398,10 @@ monthConvertions = {
 }
 
 print(monthConvertions["Jan"])
+```
 > Als je de key print krijg je de volle naam te ien
 
+```python
 monthConvertions = {
     "Jan": "January",
     "Feb": "February",
@@ -401,9 +409,11 @@ monthConvertions = {
 }
 
 print(monthConvertions.get("adg", "Not a valid key"))
+```
 > Je kan ook de .get function gebruiken. Als een key invalid is kan je daarnaast een devault value geven
 
 ## While loop
+```python
 i = 1
 
 while i <= 10:
@@ -411,12 +421,16 @@ while i <= 10:
     i += 1
 
 print("Done with loop")
+```
 > Zo doe je de basicc while loop in python
 
+```python
 for(let i = 0; i < 100; i++){}
+```
 > Dit is hoe je dit kan doen in JS, maar je kan geen ; gebruiken in Python op deze manier
 
 ## Building a guessing game
+```python
 secret_word = "giraffe"
 guess = ""
 guess_count = 0
@@ -435,39 +449,54 @@ if out_of_guesses: #Je hoeft geen === True op te schrijven, hij is standaard tru
 else:
     print("You win!")
 
+```
+
 ## for loops
+```python
 for letter in "Giraffe Academy":
     print(letter)
+```
 > Loops door de letters
 
+```python
 friends = ["Jim", "Karen", "Kevin"]
 for friend in friends:
     print(friend)
+```
 > For loop met een array
-
+```python
 for index in range(10):
     print(index)
+```
 > print range van 0 tot 9
 
+```python
 for index in range(3, 10):
     print(index)
+```
 > Kan ook rang van 3 tot 9 doen bijvoorbeeld
 
+```python
 friends = ["Jim", "Karen", "Kevin"]
 
 for index in range(len(friends)):
     print(index)
+```
 > De lenght function is geschreven als len()
 
+```python
 friends = ["Jim", "Karen", "Kevin"]
 
 for index in range(2):
     print(friends[index])
+```
 > Zo kan je de range van de array doen
 
+```python
 for index in range(10):
     if index == 0:
         print("first")
     else:
         print("not first")
+```
 > Een if statement binnen een for loop
